@@ -1,0 +1,1157 @@
+[
+  {
+    "text": "Users",
+    "href": "#/user-management/users",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Aggregator User",
+    "href": "#/user-management/aggregator-users",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Roles",
+    "href": "#/user-management/roles-list",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Designations",
+    "href": "#/user-management/designations",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Department",
+    "href": "#/user-management/list-department",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Gender",
+    "href": "#/user-management/genders",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Marital Status",
+    "href": "#/user-management/marital-status",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "renunciation",
+    "href": "#/user-management/renunciation",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "User Audit Log",
+    "href": "#/user-management/user-audit-log",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Notification Logs",
+    "href": "#/user-management/notifications-log",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Shifts",
+    "href": "#/cinema-manager/shifts",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "User Shifts",
+    "href": "#/cinema-manager/user-shifts",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Shift Close",
+    "href": "#/cinema-manager/shifts-close",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "View Rate Card Group",
+    "href": "#/cinema-manager/view-rate-card-group",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Access Rights For Schedule",
+    "href": "#/cinema-manager/access-rights-for-schedule",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Sales Channel For Food and Beverages",
+    "href": "#/cinema-manager/access-rights-for-fnb",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Checklists",
+    "href": "#/cinema-manager/list-checklists",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Feedback Forms",
+    "href": "#/cinema-manager/feedback-forms",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Schedule List",
+    "href": "#/cinema-manager/schedule-comments",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movies",
+    "href": "#/cinema-manager/movies",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie Rate Card",
+    "href": "#/cinema-manager/movie-rate-card",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cinema Settings",
+    "href": "#/cinema-manager/cinema-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cinemas",
+    "href": "#/cinema-manager/cinemas",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Screens",
+    "href": "#/cinema-manager/screens",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Seat Type",
+    "href": "#/cinema-manager/seat-type",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Screen Types",
+    "href": "#/cinema-manager/screen-type",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Screen Size Formats",
+    "href": "#/cinema-manager/screen-size-format",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Seat Layout",
+    "href": "#/cinema-manager/seat-layout",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Ticket Pricing",
+    "href": "#/home/homepage",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Schedules",
+    "href": "#/cinema-manager/view-schedule",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Schedule Overview",
+    "href": "#/cinema-manager/view-schedule-overview",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Scheduled Movies Order",
+    "href": "#/cinema-manager/scheduled-movies-order",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Upcoming Movies Order",
+    "href": "#/cinema-manager/upcoming-movies-order",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Planned Schedule",
+    "href": "#/cinema-manager/view-planned-schedule",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Reserved Seats",
+    "href": "#/cinema-manager/reserve-seats-list",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Float Amount",
+    "href": "#/cinema-manager/float-amount",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Make A Refund",
+    "href": "#/cinema-manager/make-a-refund",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Payment Gateway Refund",
+    "href": "#/cinema-manager/payment-gateway-refund",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Show Refund",
+    "href": "#/cinema-manager/show-refund",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Concession",
+    "href": "#/cinema-manager/concession",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Weekends",
+    "href": "#/cinema-manager/weekends",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Hardware Device Settings",
+    "href": "#/cinema-manager/hardware-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Signages URL",
+    "href": "#/cinema-manager/signage-url",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Release Seat",
+    "href": "#/cinema-manager/release-seat",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Support Ticket",
+    "href": "#/cinema-manager/support-ticketing",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Ticket Type",
+    "href": "#/master/ticket-type",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Audit Logs",
+    "href": "#/cinema-manager/fnb-audit-logs",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "F&B Dynamic Pricing",
+    "href": "#/cinema-manager/fnb-dynamic-pricing",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Distributors",
+    "href": "#/distributor/distributors",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Share Type",
+    "href": "#/distributor/distributor-share-type",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Contract",
+    "href": "#/distributor/contract",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Week Wise Contract",
+    "href": "#/distributor/weekwise-contract",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Distributor Contract",
+    "href": "#/distributor/distributor-contract",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Distributor Deduction",
+    "href": "#/distributor/distributor-deduction",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Checklist Categories",
+    "href": "#/master/checklist-categories",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Image Gallery",
+    "href": "#/master/image-gallery",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Tax Types",
+    "href": "#/master/tax-types",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Add-ons",
+    "href": "#/master/add-ons",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "banners",
+    "href": "#/master/banners",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Global Options Settings",
+    "href": "#/master/global-options-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cinema Types",
+    "href": "#/master/cinema-types",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Tier Types",
+    "href": "#/master/tier-types",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Country",
+    "href": "#/master/countries",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "States",
+    "href": "#/master/states",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cities",
+    "href": "#/master/cities",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Regions",
+    "href": "#/master/regions",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Denominations",
+    "href": "#/master/denominations",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Production Companies",
+    "href": "#/master/productions",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Censor Ratings",
+    "href": "#/master/ratings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Crews",
+    "href": "#/master/crews",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cast & Crew Details",
+    "href": "#/master/cast-crew",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Currencies",
+    "href": "#/master/currencies",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Currencies Conversion",
+    "href": "#/master/currencies-conversion",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Schedule Comments",
+    "href": "#/master/schedule-comments-master",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Booking Sources",
+    "href": "#/master/booking-sources",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Genre",
+    "href": "#/master/genres",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie Labels",
+    "href": "#/master/movie-labels",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Hardware Locations",
+    "href": "#/master/hardware-locations",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Hardwares",
+    "href": "#/master/hardwares",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Language",
+    "href": "#/master/languages",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Image Settings",
+    "href": "#/master/image-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie Format",
+    "href": "#/master/movie-formats",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie Category",
+    "href": "#/master/movie-categories",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Module",
+    "href": "#/master/modules",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Organizations",
+    "href": "#/master/organizations",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Payment Mode",
+    "href": "#/master/payment-modes",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Refund Reasons",
+    "href": "#/master/refund-reasons",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Signage Type",
+    "href": "#/master/signage-types",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Sound Formats",
+    "href": "#/master/sound-formats",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Clients",
+    "href": "#/master/clients",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Status",
+    "href": "#/master/statuses",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Unit Converter",
+    "href": "#/master/unit-converter",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Unit of Measurements",
+    "href": "#/master/unit-of-measurment",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Weekdays",
+    "href": "#/master/weekdays",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Booking User Categories",
+    "href": "#/master/booking-user-category",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Document Verification",
+    "href": "#/master/document-verification",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Ticket Templates",
+    "href": "#/master/ticket-templates",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Receipt Templates",
+    "href": "#/master/receipts-template",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Receipts",
+    "href": "#/master/receipts",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cinema Ticket Templates",
+    "href": "#/master/cinema-ticket-templates",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Auto Email Report V3",
+    "href": "#/master/auto-email-v3",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Email Template",
+    "href": "#/master/email-template",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "SMS Template",
+    "href": "#/master/sms-template",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Support Ticket Category",
+    "href": "#/master/support-ticket-category",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Aspect-ratio",
+    "href": "#/master/aspect-ratios",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie-Resolution",
+    "href": "#/master/movie-resolutions",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie Experience",
+    "href": "#/master/movie-experiences",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Translations",
+    "href": "#/master/translations-list",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Signage Mapping",
+    "href": "#/cinema-manager/signage-mapping",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Seat Reservation Type",
+    "href": "#/master/seat-reservation-types",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie Seat Images",
+    "href": "#/master/movie-seat-images",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Backup Settings",
+    "href": "#/master/backup-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Features",
+    "href": "#/master/features",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Ticket Price Configuration",
+    "href": "#/master/ticket-price-configurations",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Raw Material Categories",
+    "href": "#/fnb/raw-materials-categories",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Raw Materials",
+    "href": "#/fnb/raw-materials",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Modifiers",
+    "href": "#/fnb/modifier-categories",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Vendors",
+    "href": "#/fnb/vendors",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Purchase Order",
+    "href": "#/fnb/purchase-order",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Store Management",
+    "href": "#/fnb/store-management",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "PO Inward / GRN",
+    "href": "#/fnb/stock-in",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Stock Requisition",
+    "href": "#/fnb/stock-requisition",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Transfer Stock",
+    "href": "#/fnb/transfer-stocks-v2",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Transfer Stock Log",
+    "href": "#/fnb/transfer-stocks-logs",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Stock Take",
+    "href": "#/fnb/stock-take",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Stock Take Logs",
+    "href": "#/fnb/stock-take-logs",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Stock Take Summary",
+    "href": "#/fnb/stock-take-summary",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Concession Stock",
+    "href": "#/fnb/concession-stock",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Food Categories",
+    "href": "#/fnb/food-categories",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Recipe",
+    "href": "#/fnb/recipes",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Customization",
+    "href": "#/fnb/customization",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "F&B items",
+    "href": "#/fnb/fnb-items",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Wastage Management",
+    "href": "#/fnb/fnb-wastage",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Goods Return",
+    "href": "#/fnb/good-return",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Invoice",
+    "href": "#/fnb/invoice",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Report Builder FnB",
+    "href": "#/reports/report-builder-fnb",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Website Cash Card Status",
+    "href": "#/reports/cash-card-status",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Show Overview",
+    "href": "#/reports/showoverview",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Occupancy Report",
+    "href": "#/reports/occupancy",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Summary and Performance Report Lebanon",
+    "href": "#/reports/performance-summary-report-v4",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Summary And Performance Report",
+    "href": "#/reports/summary-performance-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "GCAM Report",
+    "href": "#/reports/gcam-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "MTax Report",
+    "href": "#/reports/mtax-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Box Office Detail Report",
+    "href": "#/reports/box-office-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Box Office Summary Report",
+    "href": "#/reports/box-office-summary-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cashier Shift Close",
+    "href": "#/reports/cashier-shift-close",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Screen Aggregator Report",
+    "href": "#/reports/aggregator-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Price Card Summary Report",
+    "href": "#/reports/price-card-summary-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Housekeeping Report",
+    "href": "#/reports/house-keeping-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Sales Register Report",
+    "href": "#/reports/sales-register-report-beta",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "E-Transactions Report",
+    "href": "#/reports/etransactions-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Refund Show Detail Report",
+    "href": "#/reports/refund-show-detail-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Receipt Summary",
+    "href": "#/reports/receipt-summary",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "FnB Combo Sales Report",
+    "href": "#/reports/fnb-combo-sales-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Box Office Receipt Report",
+    "href": "#/reports/box-office-receipt-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Online Bookings Report",
+    "href": "#/reports/online-bookings-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Raw Material Supplier Wise Cost Report",
+    "href": "#/reports/raw-material-supplier-wise-cost-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cashier Revenue Report",
+    "href": "#/reports/cashier-revenue-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Transactions",
+    "href": "#/reports/transactions",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Reservations Log",
+    "href": "#/reports/show-reservations",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Report Builder",
+    "href": "#/reports/report-builder",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Unpaid Bookings",
+    "href": "#/reports/unpaid-bookings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Transaction Refund Report",
+    "href": "#/reports/transactions-refund-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Swap and Transaction Refund Report",
+    "href": "#/reports/swap-transaction-refund-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Swap Transactions",
+    "href": "#/reports/swap-transaction",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cash Cards",
+    "href": "#/marketing/cash-cards",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "CMS Pages",
+    "href": "#/marketing/list-pages",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Promotions & Offers",
+    "href": "#/marketing/promotions-and-offers",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Dynamic Voucher",
+    "href": "#/marketing/dynamic-vouchers",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Vouchers",
+    "href": "#/vouchers/get-vouchers-v2",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Customer Loyalty Points",
+    "href": "#/marketing/customer-loyalty-points",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Global Loyalty Settings",
+    "href": "#/marketing/global-loyalty-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cinema Loyalty Settings",
+    "href": "#/marketing/cinema-loyalty-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Loyalty",
+    "href": "#/marketing/loyalty",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Bank",
+    "href": "#/marketing/bank",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Institution",
+    "href": "#/marketing/institution",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Offer Types",
+    "href": "#/marketing/offer-types",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Bin Numbers",
+    "href": "#/marketing/bin-Numbers",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Card Type",
+    "href": "#/marketing/card-type",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "referral-code",
+    "href": "#/master/referral-code",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Merchandise Vouchers",
+    "href": "#/vouchers/get-vouchers-merch",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Categories",
+    "href": "#/mycinemas/categories",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movies Category",
+    "href": "#/mycinemas/myfestival-movies",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "MyCinema Cinema Schedule",
+    "href": "#/my-cinema/add-schedule",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Cinema Schedule List",
+    "href": "#/my-cinema/schedule-list",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Movie License",
+    "href": "#/my-cinema/movie-licence",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "OnDemand Master Cinema Setting",
+    "href": "#/mycinemas/ondemand-cinema-setting",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "CMS - MyCinema",
+    "href": "#/mycinemas/cms",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "MACCS Settings",
+    "href": "#/cinema-manager/maccs-settings",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "MACCS Logs",
+    "href": "#/reports/get-macs-log",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "MACCS Movie Status",
+    "href": "#/reports/get-maccs-movie-list",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "View List Of Pages",
+    "href": "#/pages/view-list-of-pages",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "List Of Pages",
+    "href": "#/pages/list-of-pages",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "View Pop Up Pages",
+    "href": "#/pop-up-pages/get-popup-pages",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "QR Code List",
+    "href": "#/qr-code/list-qr-codes",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Budget Tracker",
+    "href": "#/budget-tracker/budget-tracker-page",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Budget Tracker Report",
+    "href": "#/budget-tracker/budget-tracker-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Month And Day Wise",
+    "href": "#/reports/month-day-wise-report",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "English",
+    "href": "#",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Home",
+    "href": "#/",
+    "firstSeenUnder": "User Management"
+  },
+  {
+    "text": "Tax Settings",
+    "href": "#/cinema-manager/tax-settings",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "Price Card",
+    "href": "#/cinema-manager/list-private-rate-card",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "Price Card Groups",
+    "href": "#/cinema-manager/list-ratecard-groups",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "Price Card Groups Slots",
+    "href": "#/cinema-manager/ratecard-groups-slots",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "Movie Addon Charges",
+    "href": "#/cinema-manager/addon_charges",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "Schedule Audit Logs",
+    "href": "#/cinema-manager/schedule-audit-logs",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "System Logs",
+    "href": "#/cinema-manager/system-logs",
+    "firstSeenUnder": "Exhibitor Management"
+  },
+  {
+    "text": "Sub Recipes",
+    "href": "#/fnb/subrecipes",
+    "firstSeenUnder": "Food & Beverages"
+  },
+  {
+    "text": "Daily Sales Records",
+    "href": "#/reports/daily-sales-reports/dailysalesreport",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Aggregators Daily Sales Report",
+    "href": "#/reports/daily-sales-reports/aggregator-daily-sales-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Screen Wise Collection Report",
+    "href": "#/reports/cinema-reports/screen-wise-collection-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Distributor Collection Report",
+    "href": "#/reports/cinema-reports/distributor-collection-report-v5-qfx",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Distributor Summary",
+    "href": "#/reports/cinema-reports/distributor-summary",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Movie Analytics",
+    "href": "#/reports/movie-reports/movie-analytics",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Film wise collection report",
+    "href": "#/reports/movie-reports/film-wise-collection-report-v2",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Online Aggregators Transaction Report",
+    "href": "#/reports/movie-reports/aggregators-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Advance Booking Report",
+    "href": "#/reports/movie-reports/advance-booking-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "F&B Analytics",
+    "href": "#/reports/fnb-reports/fnb-analytics",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "F&B Transactions",
+    "href": "#/reports/fnb-reports/fnb-transactions",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "F&B App orders",
+    "href": "#/reports/fnb-reports/fnb-orders",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Recipe Report",
+    "href": "#/reports/fnb-reports/recipe-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Fast Moving Report",
+    "href": "#/reports/fnb-reports/fast-moving-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Concession Daily Report",
+    "href": "#/reports/fnb-reports/concession-daily-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "COGS Report",
+    "href": "#/reports/fnb-reports/cogs-report-v2",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Stock Wastage Report",
+    "href": "#/reports/fnb-reports/stock-wastage-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Current Stock Report",
+    "href": "#/reports/fnb-reports/current-stock-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Payment Typeswise Sales Report",
+    "href": "#/reports/fnb-reports/municipality-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Expiry Report",
+    "href": "#/reports/fnb-reports/expiry-report",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "Payment Gateway Reconciliation",
+    "href": "#/reports/payment-gateway-reconciliation",
+    "firstSeenUnder": "Reports"
+  },
+  {
+    "text": "MyCinema Daily Sales Report",
+    "href": "#/mycinemas/daily-sales-report",
+    "firstSeenUnder": "My Cinemas"
+  },
+  {
+    "text": "MyCinema Transaction Report",
+    "href": "#/mycinemas/transaction-report",
+    "firstSeenUnder": "My Cinemas"
+  }
+]
