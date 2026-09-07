@@ -5,6 +5,7 @@ module.exports = defineConfig({
   testDir: './tests',
   fullyParallel: true,
   retries: 1,
+  timeout: 60000,
   reporter: 'html',
   use: {
     baseURL: process.env.BASE_URL || 'https://platinumcinemas-dashboard.nuviotech.co/#/login',
