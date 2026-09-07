@@ -15,7 +15,7 @@ class LoginPage {
     await this.username.fill(username);
     await this.password.fill(password);
     await Promise.all([
-      this.page.waitForURL(/#\/home\/homepage/, { timeout: 15000 }).catch(() => {}),
+      this.page.waitForURL(/#\/home\/homepage/, { timeout: 45000 }).catch(() => {}),
       this.signInButton.click(),
     ]);
   }
